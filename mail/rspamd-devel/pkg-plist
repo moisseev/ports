@@ -267,6 +267,7 @@ share/man/man8/rspamd.8.gz
 %%DATADIR%%/lualib/lua_shape/registry.lua
 %%DATADIR%%/lualib/lua_smtp.lua
 %%DATADIR%%/lualib/lua_stat.lua
+%%DATADIR%%/lualib/lua_task_profile.lua
 %%DATADIR%%/lualib/lua_tcp_sync.lua
 %%DATADIR%%/lualib/lua_url_filter.lua
 %%DATADIR%%/lualib/lua_urls_compose.lua
