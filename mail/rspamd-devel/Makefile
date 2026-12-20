@@ -1,5 +1,5 @@
 PORTNAME=	rspamd
-PORTVERSION=	4.3.4.a1.20261218
+PORTVERSION=	4.3.5.a1.20261220
 CATEGORIES=	mail
 PKGNAMESUFFIX=	-devel
 
@@ -20,7 +20,7 @@ USES=		cmake compiler:c++20-lang cpe gnome libarchive perl5 pkgconfig \
 		sqlite ssl
 CPE_VENDOR=	${PORTNAME}_project
 USE_GITHUB=	yes
-GH_TAGNAME=	10f4211
+GH_TAGNAME=	ca671d2
 USE_GNOME=	glib20
 USE_LDCONFIG=	yes
 USE_PERL5=	build run
