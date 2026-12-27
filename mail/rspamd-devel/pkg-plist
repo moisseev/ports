@@ -416,6 +416,7 @@ share/man/man8/rspamd.8.gz
 %%DATADIR%%/www/css/d3evolution.css
 %%DATADIR%%/www/css/d3pie.css
 %%DATADIR%%/www/css/icons.css
+%%DATADIR%%/www/css/noscript.css
 %%DATADIR%%/www/css/nprogress.css
 %%DATADIR%%/www/css/prism.css
 %%DATADIR%%/www/css/rspamd.css
